@@ -1,0 +1,66 @@
+# Didactic guide: Face Privacy Toolkit / Kit de Privacidad Facial
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Goal
+
+Learn how to use `face_privacy.py` step by step, understand each option and verify the result.
+
+## Before you start
+
+A small, privacy-focused Python toolkit for working with portrait images you own. It helps you inspect/remove metadata, redact faces/regions, compare local images by visual similarity, and generate manual reverse-image search links. It also includes a local web interface.
+
+## Step 1. Prepare the environment
+
+```bash
+git clone https://github.com/BENDER35/face-privacy-toolk.git
+cd face-privacy-toolk
+chmod +x face_privacy.py
+```
+
+## Step 2. Test safely
+
+Run the help or dry-run mode first (if available) and read the output:
+
+```bash
+./face_privacy.py --help
+```
+
+## Step 3. Run a real case
+
+```bash
+git clone https://github.com/BENDER35/face-privacy-toolkit.git
+cd face-privacy-toolkit
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+pip install opencv-python-headless
+```
+
+## Step 4. Verify
+
+- Check the generated files and terminal output.
+- Run `git status` to confirm no unexpected changes.
+- If something fails, rerun with `--help` and review the requirements.
+
+## Exercises
+
+1. Run the script with each main option and note the differences.
+2. Change one parameter and explain how the result changes.
+3. Restore the initial state with `git checkout -- .`.
+
+## Troubleshooting
+
+| Symptom | Action |
+|---|---|
+| `Permission denied` | `chmod +x face_privacy.py` |
+| Missing Python module | `python3 -m pip install <module>` |
+| Mirror not syncing | Check `GITLAB_TOKEN` / `GH_TOKEN` secrets |
+
+## Glossary
+
+- **script**: file with instructions to automate a task.
+- **mirror**: identical copy of the repository on another platform.
+- **dry-run**: simulation that changes nothing.
+
+For more context: A small, privacy-focused Python toolkit for working with portrait images you own. It helps you inspect/remove metadata, redact faces/regions, compare local images by visual similarity, and generate manual reverse-image search links. It also includes a local web interface..

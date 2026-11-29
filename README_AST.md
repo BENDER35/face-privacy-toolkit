@@ -1,0 +1,57 @@
+# Face Privacy Toolkit / Kit de Privacidad Facial
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentación en castellán, inglés y bable/asturianu.
+
+## Descripción
+
+A small, privacy-focused Python toolkit for working with portrait images you own. It helps you inspect/remove metadata, redact faces/regions, compare local images by visual similarity, and generate manual reverse-image search links. It also includes a local web interface.
+
+## Ficheros principales
+
+- `face_privacy.py`
+- `scripts/build_deb.sh`
+- `scripts/build_zip.sh`
+- `web_app.py`
+
+
+## Requisitos
+
+- Git y un terminal con Bash (Linux, macOS o WSL).
+- Python 3 o PowerShell, según el script.
+- Permisos d’execución: `chmod +x *.sh`.
+
+## Instalación
+
+```bash
+git clone https://github.com/BENDER35/face-privacy-toolk.git
+cd face-privacy-toolk
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usu
+
+```bash
+git clone https://github.com/BENDER35/face-privacy-toolkit.git
+cd face-privacy-toolkit
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+pip install opencv-python-headless
+```
+
+Usa siempres `--help` pa ver les opciones reales.
+
+## Espeyu automáticu
+
+Sincronización bidireccional GitHub ↔ GitLab con GitHub Actions y GitLab CI. Los tokens guárden(se) como secretos (`GITLAB_TOKEN` en GitHub, `GH_TOKEN` en GitLab).
+
+- GitHub: `BENDER35/face-privacy-toolk`
+- GitLab: `BENDER_5000/face-privacy-toolk`
+
+Pa forzar una sincronización manual, executa `scripts/mirror-to-gitlab.sh` o `scripts/mirror-to-github.sh`.
+
+## Llicencia
+
+Mira el ficheru `LICENSE` del repositoriu.

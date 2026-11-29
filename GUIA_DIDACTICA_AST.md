@@ -1,0 +1,66 @@
+# Guía didáctica: Face Privacy Toolkit / Kit de Privacidad Facial
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Oxetivu
+
+Aprender a usar `face_privacy.py` pasu a pasu, entender cada opción y comprobar el resultáu.
+
+## Antes d’empezar
+
+A small, privacy-focused Python toolkit for working with portrait images you own. It helps you inspect/remove metadata, redact faces/regions, compare local images by visual similarity, and generate manual reverse-image search links. It also includes a local web interface.
+
+## Pasu 1. Preparar l’entornu
+
+```bash
+git clone https://github.com/BENDER35/face-privacy-toolk.git
+cd face-privacy-toolk
+chmod +x face_privacy.py
+```
+
+## Pasu 2. Probar de forma segura
+
+Executa primero l’ayuda o’l modo simulación (si esiste) y llee la salida:
+
+```bash
+./face_privacy.py --help
+```
+
+## Pasu 3. Executar un casu real
+
+```bash
+git clone https://github.com/BENDER35/face-privacy-toolkit.git
+cd face-privacy-toolkit
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+pip install opencv-python-headless
+```
+
+## Pasu 4. Comprobar
+
+- Mira los ficheros xeneraos y la salida de terminal.
+- Usa `git status` pa confirmar que nun hai cambeos inesperaos.
+- Si da fallu, vuelve executar con `--help` y revisa los requisitos.
+
+## Exercicios
+
+1. Executa el script con cada opción principal y anota les diferencies.
+2. Cambia un parámetru y esplica cómo cambia’l resultáu.
+3. Restaura l’estáu inicial con `git checkout -- .`.
+
+## Problemes habituales
+
+| Síntoma | Aición |
+|---|---|
+| `Permission denied` | `chmod +x face_privacy.py` |
+| Falta un módulu de Python | `python3 -m pip install <módulu>` |
+| L’espeyu nun sincroniza | Comprueba los secretos `GITLAB_TOKEN` / `GH_TOKEN` |
+
+## Glosariu
+
+- **script**: ficheru con instrucciones pa automatizar una xera.
+- **espeyu**: copia idéntica del repositoriu n’otra plataforma.
+- **dry-run**: simulación que nun cambia nada.
+
+Pa más contestu: A small, privacy-focused Python toolkit for working with portrait images you own. It helps you inspect/remove metadata, redact faces/regions, compare local images by visual similarity, and generate manual reverse-image search links. It also includes a local web interface..
