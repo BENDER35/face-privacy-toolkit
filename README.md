@@ -1,4 +1,9 @@
-# Face Privacy Toolkit / Kit de Privacidad Facial
+# Mirror Status
+- GitHub: https://github.com/BENDER35/detecc_4000
+- GitLab: https://gitlab.com/BENDER_5000/detecc_4000
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 [English](#english) | [Español](#español)
 
